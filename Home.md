@@ -1,3 +1,3 @@
 Welcome to the TrulyQuantumChess wiki!
 
-[[logo.png]]
+<center>[[logo.png]]</center>
