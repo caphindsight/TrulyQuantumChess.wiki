@@ -1,0 +1,1 @@
+All kings of weird quantum situations that can be modeled with pieces of quantum chess.
