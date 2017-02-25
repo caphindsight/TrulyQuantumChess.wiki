@@ -11,18 +11,15 @@ This is likely to change in the future versions.
 All pieces in quantum chess mimic the moves that their ordinary chess counterparts can make.
 
 ### How do I make a move?
-1. Click on the piece with which you would like to make a move. The square of the piece should be highlighted green.
-2. Click on the square (empty or occupied) on which you would like to make a move with your piece. In case there's an opponent's piece at this square, it will be captured.
-
-The initial chessboard:
+0. Suppose the chessboard looks like this:
 
 [[screenshots/001.png]]
 
-White pawn at E2 selected (by tapping on E2):
+1. Click on the piece with which you would like to make a move. The square of the piece should be highlighted with green.
 
 [[screenshots/002.png]]
 
-A move E2 - E4 was made (by subsequently tapping on E4):
+2. Click on the square (empty or occupied) on which you would like to make a move with your piece. In case there's an opponent's piece at this square, it will be captured.
 
 [[screenshots/003.png]]
 
@@ -46,3 +43,21 @@ Example: white queen is in a superposition of being at D1 and at F4. This situat
 
 You can't capture your opponent's pieces with quantum moves.
 
+### How do I make a quantum move?
+Simple!
+
+1. Select (by tapping) the piece with which you'd like to make a quantum move. This should highlight it with green.
+
+[[screenshots/005.png]]
+
+2. Tap again on the selected piece to initiate the quantum move. This should highlight it with purple. Purple means quantum!
+
+[[screenshots/006.png]]
+
+3. Tap on the intermediate square of the quantum move (for the example above, this should be F3). This should highlight it as green.
+
+[[screenshots/007.png]]
+
+4. Tap on the final square of the quantum move, or on the same square again if you want your quantum move to be a single move. In the example above, this square would be F4.
+
+[[screenshots/008.png]]
