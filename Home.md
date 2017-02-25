@@ -1,5 +1,5 @@
 Welcome to the TrulyQuantumChess wiki!
 
-<center>
+<p style="text-align: center;">
 [[logo.png]]
-</center>
+</p>
