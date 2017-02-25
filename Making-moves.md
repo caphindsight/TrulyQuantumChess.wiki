@@ -1,15 +1,13 @@
-# Making moves
-
 This tutorial is on making moves in truly quantum chess.
 
-## Board sharing
+# Board sharing
 In the early alpha version, players can move all of the pieces on the board. The game will check that any move is followed by a move with a piece of different color, but it will let anybody with a link to the board to make moves.
 
 The game can still be exciting to play, if the players are honest. Just like the ordinary chess match with a regular, non-electronic chessboard.
 
 This is likely to change in the future versions.
 
-## Making ordinary moves
+# Making ordinary moves
 All pieces in quantum chess mimic the moves that their ordinary chess counterparts can make.
 
 ### How do I make a move?
