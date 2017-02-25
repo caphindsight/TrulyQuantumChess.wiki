@@ -46,18 +46,22 @@ You can't capture your opponent's pieces with quantum moves.
 ### How do I make a quantum move?
 Simple!
 
-* Select (by tapping) the piece with which you'd like to make a quantum move. This should highlight it with green.
+* Suppose that the chessboard looks like this:
 
 [[screenshots/005.png]]
 
-* Tap again on the selected piece to initiate the quantum move. This should highlight it with purple. Purple means quantum!
+* Select (by tapping) the piece with which you'd like to make a quantum move. This should highlight it with green.
 
 [[screenshots/006.png]]
 
-* Tap on the intermediate square of the quantum move (for the example above, this should be F3). This should highlight it as green.
+* Tap again on the selected piece to initiate the quantum move. This should highlight it with purple. Purple means quantum!
 
 [[screenshots/007.png]]
 
-* Tap on the final square of the quantum move, or on the same square again if you want your quantum move to be a single move. In the example above, this square would be F4.
+* Tap on the intermediate square of the quantum move (for the example above, this should be F3). This should highlight it as green.
 
 [[screenshots/008.png]]
+
+* Tap on the final square of the quantum move, or on the same square again if you want your quantum move to be a single move. In the example above, this square would be F4.
+
+[[screenshots/009.png]]
