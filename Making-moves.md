@@ -53,6 +53,8 @@ There's also a probabilistic interpretation. One could say that the white queen 
 
 The probabilistic interpretation reigns when it comes to *measurements*. In some situations the game decides to determine the position of the white queen. In this case it *assigns* one of the above positions randomly, each with the probability of 50%.
 
+You can find a lot more on our page on [quantum magic](/Quantum-magic).
+
 ### How do I make a quantum move?
 Simple!
 
