@@ -31,3 +31,18 @@ At this point, there's no mechanism for undoing completed moves.
 
 When you've already selected a piece and want to make a move with another piece, click on the selected piece two times.
 
+# Making quantum moves
+
+### What is a quantum move?
+The most important modification of the game rules is the ability to make quantum moves.
+
+A quantum move consists of one or two consequential moves made with the same piece. After the quantum move is made, the whole chessboard enters a *quantum superposition* of two chessboards:
+1. On one of the two chessboards of the superposition (which are also called *harmonics*) the quantum move has succeeded, meaning that the piece has moved once or twice.
+2. On another harmonic the quantum move failed, meaning that the piece hasn't moved at all.
+
+Example: white queen is in a superposition of being at D1 and at F4. This situation was initiated by a quantum move from D1 through F3 to F4.
+
+[[screenshots/004.png]]
+
+You can't capture your opponent's pieces with quantum moves.
+
