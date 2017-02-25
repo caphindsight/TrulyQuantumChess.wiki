@@ -17,12 +17,15 @@ All pieces in quantum chess mimic the moves that their ordinary chess counterpar
 2. Click on the square (empty or occupied) on which you would like to make a move with your piece. In case there's an opponent's piece at this square, it will be captured.
 
 The initial chessboard:
+
 [[screenshots/001.png]]
 
 White pawn at E2 selected (by tapping on E2):
+
 [[screenshots/002.png]]
 
 A move E2 - E4 was made (by subsequently tapping on E4):
+
 [[screenshots/003.png]]
 
 ### How do I cancel a move?
