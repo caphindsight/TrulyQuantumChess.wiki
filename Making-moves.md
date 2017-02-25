@@ -43,6 +43,16 @@ Example: white queen is in a superposition of being at D1 and at F4. This situat
 
 You can't capture your opponent's pieces with quantum moves.
 
+### What does it mean?
+How does one perceive the quantum superposition?
+
+This is easy! Simply accept that the whole ensemble of chessboards (aka harmonics) exists at the same time.
+You are now playing on *both* chessboards simultaneously.
+
+There's also a probabilistic interpretation. One could say that the white queen is at D1 with 50% probability and at F4 with 50% probability. However, this is not completely true: the position of the queen *isn't predetermined*. It is completely unknown, not just to you, but in principle. Both harmonics exist in their own way!
+
+The probabilistic interpretation reigns when it comes to *measurements*. In some situations the game decides to determine the position of the white queen. In this case it *assigns* one of the above positions randomly, each with the probability of 50%.
+
 ### How do I make a quantum move?
 Simple!
 
