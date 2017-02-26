@@ -38,4 +38,4 @@ Instead, bishop will capture half queen:
 [[screenshots/019.png]]
 
 The white queen is now in the quantum superposition of being *dead and alive*, just like Schrodinger's cat!
-The game goes on, leaving whites in frustration of whether they have a queen or not. Just like with any superposition, ofcourse, the fate of this issue is *undetermined at this point*. Whenever the measurement will occur, whites will find themselves in posession of the queen with 50% chance :)
+The game goes on, leaving whites in frustration of whether they have a queen or not. Just like with any superposition, of course, the fate of this issue is *undetermined at this point*. Whenever the measurement will occur, whites will find themselves in possession of the queen with 50% chance :)
