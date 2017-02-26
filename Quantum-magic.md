@@ -12,4 +12,23 @@ Our world *is* like that.
 
 In everyday life we don't see superpositions much, because they tend to quickly get evaporated because of the violent interactions with the environment. But in principle, you *can* preserve superpositions and work with them! That's what they are trying to do in order to get the q[quantum computer](https://en.wikipedia.org/wiki/Quantum_computing) working.
 
+### How would we perceive superpositions?
+How would we, as human being, perceive quantum superpositions? Well, until we do, there couldn't be a clear answer :)
+
+What we do know already is how our equipment (measuring devices like microscopes) perceive superpositions. From this we have experimental evidence that the existence superpositions *does* influence the system.
+
+### How can we interpret superpositions of chess pieces?
+Well, we can adjust two kinds of interpretations:
+
+1. We can say, as we did before, that the white queen is on two squares simultaneously. That would be true, but it is hardly a satisfactory explanation.
+2. We can say that the white queen is either on D1 or on F4 – we just don't know yet. *This isn't correct in all cases*, meaning that until the exact position of the white queen is decided, both positions play a significant part in the development of the game. The position of the white queen *is not* predetermined.
+
+But this second interpretation offers a beautiful insight on how superpositions behave in some situations. Sometimes a specific situation arises in the game, when the quantum chessboard can no longer exist in superposition consistently. Whenever this happens, a *measurement* occurs.
+
+Measurements *assign* positions to some quantum pieces, following the rules of the game described in this document. The choice is always made randomly, based on the probability, which is shown for each piece by the special *probability-meter*.
+
+For example, on the quantum chessboard above the white queen has a 50% chance of revealing itself on either D1 or F4 upon measurement. However until it happens, it will happily sustain itself in the quantum superposition.
+
+Again: *the probabilistic interpretation is only correct when the measurement happens*. Besides measurements, quantum superpositions exist on their own.
+
 
