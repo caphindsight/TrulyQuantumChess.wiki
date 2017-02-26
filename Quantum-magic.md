@@ -1,6 +1,6 @@
 All kings of weird quantum situations that can be modeled with pieces of quantum chess.
 
-#Quantum magic #1 -- *The measurement*
+# Measurements
 
 * Suppose the chessboard looks like this:
 
@@ -26,7 +26,7 @@ In the first case there wasn't the white queen on F4!
 
 In the second case unlike the previous one the white queen occupied F4 so the black queen couldn't come and get the pawn.
 
-#Quantum magic #2 -- *Struggle for a chessboard cell*
+# Conflicts on chessboard squares
 
 * Let's return to our starting chessboard position:
 
@@ -60,10 +60,10 @@ In different game or time the result with 50% probability may be opposite:
 
 [[screenshots/016.png]]
 
-#Quantum magic #3 -- *The multiplicity of chessboards*
+# Superpositions
 
 Every time you make a quantum move you double the current number of classical chessboards.
 
 Every time the measurement occurs it reduces the number of classical chessboards twice.
 
-#Quantum magic #4 -- *Quantum entanglement*
+# Quantum entanglement
