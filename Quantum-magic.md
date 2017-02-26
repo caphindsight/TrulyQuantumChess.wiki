@@ -47,3 +47,4 @@ The game goes on, leaving whites in frustration of whether they have a queen or 
 Measurements, as was mentioned earlier, assign positions to superposed pieces. What needs to happen in order for measurement to occur? We have a pretty well-formed criterion of this:
 
 > Whenever any square of the chessboard appears in a superposition of being occupied by different pieces (belonging to the same player, or to different players), a measurement occurs in order to determine which piece occupies the board.
+> Measurements are designed to be of minimal influence on the existing superposition. They will only resolve conflicts between pieces for any square of the chessboard, leaving untouched any superposition which doesn't pose such conflicts.
