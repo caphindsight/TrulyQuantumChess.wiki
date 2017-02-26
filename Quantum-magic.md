@@ -32,4 +32,9 @@ For example, on the quantum chessboard above the white queen has a 50% chance of
 Again: *the probabilistic interpretation is only correct when the measurement happens*. Besides measurements, quantum superpositions exist on their own.
 
 ### Schrodinger's queen
-Suppose 
+Suppose that on the quantum chessboard above, the blacks decide to play "black bishop C8 : F5 takes queen". Will this trigger a measurement to decide whether the queen is captured or not?
+
+No. The amount of inconsistency caused by this move isn't enough to destroy the quantum superposition (the exact criteria of which can be find below in this document).
+
+Instead, bishop will capture half queen:
+[[screenshots/019.png]]
