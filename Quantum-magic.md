@@ -44,4 +44,6 @@ The white queen is now in the quantum superposition of being *dead and alive*, j
 The game goes on, leaving whites in frustration of whether they have a queen or not. Just like with any superposition, ofcourse, the fate of this issue is *undetermined at this point*. Whenever the measurement will occur, whites will find themselves in posession of the queen with 50% chance :)
 
 # Measurements
+Measurements, as was mentioned earlier, assign positions to superposed pieces. What needs to happen in order for measurement to occur? We have a pretty well-formed criterion of this:
 
+> Whenever any square of the chessboard appears in a superposition of being occupied by different pieces (belonging to the same player, or to different players), a measurement occurs in order to determine which piece occupies the board.
