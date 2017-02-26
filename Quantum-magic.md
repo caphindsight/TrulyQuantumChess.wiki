@@ -75,9 +75,9 @@ After this move, D1 is in superposition: it is simultaneously occupied by the wh
 
 The two possible outcomes are:
 
-[[screenshots/023.png]]
-
 [[screenshots/024.png]]
+
+[[screenshots/023.png]]
 
 Note that in the first case the queen is determined to exist, and the white king *hasn't moved at all*. The whites have spent their turn to act on measuring the superposition.
 
