@@ -1,67 +1,15 @@
 All kings of weird quantum situations that can be modeled with pieces of quantum chess.
 
-# Measurements
-
-* Suppose the chessboard looks like this:
-
-[[screenshots/010.png]]
-
-White queen is the only piece that is in the superposition.
-
-The black queen on F6 attempts to capture the white pawn on F2. There are two possible outcomes of this capture:
-
-* The capture succeeds
-
-[[screenshots/012.png]]
-
-* The capture fails
-
-[[screenshots/011.png]]
-
-###What does this mean?
-
-In the first case there wasn't the white queen on F4!
-
-In the second case unlike the previous one the white queen occupied F4 so the black queen couldn't come and get the pawn.
-
-# Conflicts on chessboard squares
-
-* Let's return to our starting chessboard position:
-
-[[screenshots/010.png]]
-
-Now we want to capture the white queen on F4 with the black queen from F6.
-
-Let's do it!
-
-[[screenshots/013.png]]
-
-Here we can see that black queen managed to occupy F4, but half of the white queen is still on D1.
-
-###What does this mean?
-
-It means that on a half of chessboards (in this case on one chessboard of two) the black queen took the white queen, and on the other half the white queen is still alive and the black queen simply moved from F6 to F4.
-
-To find out if the white queen is "really" dead (or alive) you can try to capture a black peice.
-
-Assume the game went on and now the chessboard is:
-
-[[screenshots/014.png]]
-
-At this point our aim is to capture the black queen on F3 by the white queen from D1.
-
-[[screenshots/015.png]]
-
-It seems the white queen has been dead for awhile...
-
-In different game or time the result with 50% probability may be opposite: 
-
-[[screenshots/016.png]]
-
 # Superpositions
+In quantum chess, pieces can occupy superpositions of squares. On the quantum chessboard below, the white queen is on D1 *and* F4 *at the same time*
+[[screenshots/017.png]]
 
-Every time you make a quantum move you double the current number of classical chessboards.
+### How can a piece be on two squares simultaneously?
+There isn't a complicated explanation which would make things clear :)
 
-Every time the measurement occurs it reduces the number of classical chessboards twice.
+Superpositions simply exist. Their existence is one of the fundamental laws of nature.
+Our world *is* like that.
 
-# Quantum entanglement
+In everyday life we don't see superpositions much, because they tend to quickly get evaporated because of the violent interactions with the environment. But in principle, you *can* preserve superpositions and work with them! That's what they are trying to do in order to get the q[quantum computer](https://en.wikipedia.org/wiki/Quantum_computing) working.
+
+
