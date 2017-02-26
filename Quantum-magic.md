@@ -16,15 +16,15 @@ There are two possible exits of this capture:
 
 [[screenshots/012.png]]
 
-###What does this mean?
-
-It simply means that there wasn't the white queen on F4!
-
 2. Black queen failed to fulfill her plans.
 
 [[screenshots/011.png]]
 
-Unlike the previous case the white queen occupied F4 so the black queen couldn't come and get the pawn.
+###What does this mean?
+
+In the first case there wasn't the white queen on F4!
+
+In the second case unlike the previous one the white queen occupied F4 so the black queen couldn't come and get the pawn.
 
 #Quantum magic #2 -- *Struggle for a chessboard cell*
 
