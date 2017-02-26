@@ -6,17 +6,15 @@ All kings of weird quantum situations that can be modeled with pieces of quantum
 
 [[screenshots/010.png]]
 
-As you can see all pieces but white queen made classical moves. 
+White queen is the only piece that is in the superposition.
 
-Let's try to capture the white pawn on F2 with the black queen from F6.
+The black queen on F6 attempts to capture the white pawn on F2. There are two possible outcomes of this capture:
 
-There are two possible exits of this capture:
-
-1. Black queen succeed in her task and captures the poor white pawn on F2. 
+* The capture succeeds
 
 [[screenshots/012.png]]
 
-2. Black queen failed to fulfill her plans.
+* The capture fails
 
 [[screenshots/011.png]]
 
