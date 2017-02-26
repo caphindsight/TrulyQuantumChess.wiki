@@ -5,5 +5,7 @@ The thousand-year-old game of chess meets quantum physics.
 ***
 
 Check out our tutorial on quantum chess:
-* [Making moves](Making-moves)
-* [Quantum magic](Quantum-magic)
+* [1. Making moves](1.-Making-moves)
+* [2. Superpositions](2.-Superpositions)
+* [3. Measurements](3.-Measurements)
+* [4. Entanglement](4.-Entanglement)
