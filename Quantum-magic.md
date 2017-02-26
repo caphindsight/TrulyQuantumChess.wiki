@@ -65,3 +65,20 @@ The first is: the capture succeeds. In this case the queen is no longer dead-and
 The second is: the capture fails, revealing that the whites don't have a queen. It isn't correct to say that they didn't have a queen all along, though. The measurement has just happened, it *decided* that the queen is already captured just now. In this case the board looks like this:
 
 [[screenshots/022.png]]
+
+### Non-capture measurements
+Captures with superposed pieces aren't the only example of a situation where a conflict occurs and triggers measurement.
+
+Another common way to measure superpositions is by making a move on the superposed square. Say for example that whites are uncomfortable with playing half a queen. They want the existence of their queen to be decided momentarily. Luckily, there's a move which accomplishes this: `white king E1 D1`.
+
+After this move, D1 is in superposition: it is simultaneously occupied by the white queen (which was there from the start, in this case the move with the king failed) and by the white king (this can only happen if there's no queen at D1, in this case the move with the king succeeded). As we can see, this move measures the position of the white queen!
+
+The two possible outcomes are:
+
+[[screenshots/023.png]]
+
+[[screenshots/024.png]]
+
+Note that in the first case the queen is determined to exist, and the white king *hasn't moved at all*. The whites have spent their turn to act on measuring the superposition.
+
+In the second case, the white queen is rendered dead. The white king *has moved* to D1.
