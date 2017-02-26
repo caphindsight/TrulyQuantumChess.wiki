@@ -58,7 +58,7 @@ Before the final move, the board looks like this:
 
 Now comes the interesting part. The square F5 appears to be shared by a superposition of pieces: the white queen and the black bishop. We know from the criterion above that this isn't allowed. A measurement will be triggered by the quantum chess engine in order to randomly assign the piece to the square F5. There could be two equal-chance possibilities here.
 
-The first is: the capture succeeds:
+The first is: the capture succeeds. In this case the queen is no longer dead-and-alive: it would be unfair to the whites to require them to take a 50% chance *each time* their queen makes a capture. Once something is decided by the measurement it *becomes* true. In this case, the white queen *is put into existence by measurement*:
 
 [[screenshots/021.png]]
 
