@@ -48,3 +48,10 @@ Measurements, as was mentioned earlier, assign positions to superposed pieces. W
 
 > Whenever any square of the chessboard appears in a superposition of being occupied by different pieces (belonging to the same player, or to different players), a measurement occurs in order to determine which piece occupies the board.
 > Measurements are designed to be of minimal influence on the existing superposition. They will only resolve conflicts between pieces for any square of the chessboard, leaving untouched any superposition which doesn't pose such conflicts.
+
+### Examples of measurements
+For example, say whites decide to have their revenge on the black bishop on F5. They play `white queen D1 F3` which doesn't trigger a measurement, of course, but only moves half-queen to F3. The blacks play `black pawn A7 A6` and whites decide to take a stab: `white queen F3 : F4 takes bishop`.
+
+Before the final move, the board looks like this:
+
+[[screenshots/020.png]]
