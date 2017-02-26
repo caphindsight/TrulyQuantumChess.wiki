@@ -1,7 +1,7 @@
 In quantum chess, pieces can occupy superpositions of squares. On the quantum chessboard below, the white queen is on D1 *and* F5 *at the same time*
 [[screenshots/018.png]]
 
-# How can a piece be on two squares simultaneously?
+### How can a piece be on two squares simultaneously?
 There isn't a complicated explanation which would make things clear :)
 
 Superpositions simply exist. Their existence is one of the fundamental laws of nature.
@@ -9,12 +9,12 @@ Our world *is* like that.
 
 In everyday life we don't see superpositions much, because they tend to quickly get evaporated because of the violent interactions with the environment. But in principle, you *can* preserve superpositions and work with them! That's what they are trying to do in order to get the q[quantum computer](https://en.wikipedia.org/wiki/Quantum_computing) working.
 
-# How would we perceive superpositions?
+### How would we perceive superpositions?
 How would we, as human being, perceive quantum superpositions? Well, until we do, there couldn't be a clear answer :)
 
 What we do know already is how our equipment (measuring devices like microscopes) perceive superpositions. From this we have experimental evidence that the existence superpositions *does* influence the system.
 
-# How can we interpret superpositions of chess pieces?
+### How can we interpret superpositions of chess pieces?
 Well, we can adjust two kinds of interpretations:
 
 1. We can say, as we did before, that the white queen is on two squares simultaneously. That would be true, but it is hardly a satisfactory explanation.
@@ -28,7 +28,7 @@ For example, on the quantum chessboard above the white queen has a 50% chance of
 
 Again: *the probabilistic interpretation is only correct when the measurement happens*. Besides measurements, quantum superpositions exist on their own.
 
-# Schrodinger's queen
+### Schrodinger's queen
 Suppose that on the quantum chessboard above, the blacks decide to play `black bishop C8 : F5 takes queen`. Will this trigger a measurement to decide whether the queen is captured or not?
 
 No. The amount of inconsistency caused by this move isn't enough to destroy the quantum superposition (the exact criteria of which can be find below in this document).
