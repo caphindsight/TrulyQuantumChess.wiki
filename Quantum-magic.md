@@ -1,8 +1,8 @@
 All kings of weird quantum situations that can be modeled with pieces of quantum chess.
 
 # Superpositions
-In quantum chess, pieces can occupy superpositions of squares. On the quantum chessboard below, the white queen is on D1 *and* F4 *at the same time*
-[[screenshots/017.png]]
+In quantum chess, pieces can occupy superpositions of squares. On the quantum chessboard below, the white queen is on D1 *and* F5 *at the same time*
+[[screenshots/018.png]]
 
 ### How can a piece be on two squares simultaneously?
 There isn't a complicated explanation which would make things clear :)
@@ -21,14 +21,15 @@ What we do know already is how our equipment (measuring devices like microscopes
 Well, we can adjust two kinds of interpretations:
 
 1. We can say, as we did before, that the white queen is on two squares simultaneously. That would be true, but it is hardly a satisfactory explanation.
-2. We can say that the white queen is either on D1 or on F4 – we just don't know yet. *This isn't correct in all cases*, meaning that until the exact position of the white queen is decided, both positions play a significant part in the development of the game. The position of the white queen *is not* predetermined.
+2. We can say that the white queen is either on D1 or on F5 – we just don't know yet. *This isn't correct in all cases*, meaning that until the exact position of the white queen is decided, both positions play a significant part in the development of the game. The position of the white queen *is not* predetermined.
 
 But this second interpretation offers a beautiful insight on how superpositions behave in some situations. Sometimes a specific situation arises in the game, when the quantum chessboard can no longer exist in superposition consistently. Whenever this happens, a *measurement* occurs.
 
 Measurements *assign* positions to some quantum pieces, following the rules of the game described in this document. The choice is always made randomly, based on the probability, which is shown for each piece by the special *probability-meter*.
 
-For example, on the quantum chessboard above the white queen has a 50% chance of revealing itself on either D1 or F4 upon measurement. However until it happens, it will happily sustain itself in the quantum superposition.
+For example, on the quantum chessboard above the white queen has a 50% chance of revealing itself on either D1 or F5 upon measurement. However until it happens, it will happily sustain itself in the quantum superposition.
 
 Again: *the probabilistic interpretation is only correct when the measurement happens*. Besides measurements, quantum superpositions exist on their own.
 
-
+### Schrodinger's queen
+Suppose 
