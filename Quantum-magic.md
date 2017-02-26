@@ -55,3 +55,13 @@ For example, say whites decide to have their revenge on the black bishop on F5. 
 Before the final move, the board looks like this:
 
 [[screenshots/020.png]]
+
+Now comes the interesting part. The square F5 appears to be shared by a superposition of pieces: the white queen and the black bishop. We know from the criterion above that this isn't allowed. A measurement will be triggered by the quantum chess engine in order to randomly assign the piece to the square F5. There could be two equal-chance possibilities here.
+
+The first is: the capture succeeds:
+
+[[screenshots/021.png]]
+
+The second is: the capture fails, revealing that the whites don't have a queen. It isn't correct to say that they didn't have a queen all along, though. The measurement has just happened, it *decided* that the queen is already captured just now. In this case the board looks like this:
+
+[[screenshots/022.png]]
