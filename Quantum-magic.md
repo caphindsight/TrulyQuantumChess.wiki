@@ -37,4 +37,5 @@ Suppose that on the quantum chessboard above, the blacks decide to play "black b
 No. The amount of inconsistency caused by this move isn't enough to destroy the quantum superposition (the exact criteria of which can be find below in this document).
 
 Instead, bishop will capture half queen:
+
 [[screenshots/019.png]]
