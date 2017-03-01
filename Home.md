@@ -11,3 +11,5 @@ Check out our tutorial on quantum chess:
 * [4. Entanglement](4.-Entanglement)
 * [5. Weird quantum pawns](4.-Weird-quantum-pawns)
 * [6. The endgame](6.-The-endgame)
+
+* [1. Как ходить](1.-Как-ходить)
