@@ -2,6 +2,8 @@
 
 The thousand-year-old game of chess meets quantum physics.
 
+Вариант на русском языке можно найти по ссылке [Русская версия правил](https://github.com/llama-0/TrulyQuantumChessR/wiki)
+
 ***
 
 Check out our tutorial on quantum chess:
